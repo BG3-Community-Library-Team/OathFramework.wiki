@@ -11,7 +11,8 @@ Your file will look something like this:
         {
           "SubclassTag": "PALADIN_SUBCLASS_tag-uuid-value",
           "OathbreakerTag": "OATHBREAKER_SUBCLASS_tag-uuid-value",
-          "SubclassOathBrokenEventFlag": "FLAG_NAME_VALUE_flag-uuid-value"
+          "SubclassOathBrokenEventFlag": "FLAG_NAME_VALUE_flag-uuid-value",
+          "CrimesToReact": ["Crime", "Another Crime", "Even more Crime"]
         }
       ]
     }
@@ -25,11 +26,13 @@ Example:
   "FileVersion": 1,
   "Tags": [
     {
+      "modGuids": [""],
       "OathbreakerSubclassData": [
         {
-          "SubclassTag": "PALADIN_WATCHERS_bb55a02e-bc43-4229-abe1-7d3d20093225",
-          "OathbreakerTag": "OATHBREAKER_WATCHERS_4e92ba51-82fa-4bbb-b34e-da5e68f3040d",
-          "SubclassOathBrokenEventFlag": "GLO_PaladinOathbreaker_Event_WatchersBrokeOath_c6bb3fca-aa4d-441c-95e5-3eb18b825c55"
+          "SubclassTag": "PALADIN_ANCIENTS_7c89622b-4194-41df-b2ff-145a5056ee49",
+          "OathbreakerTag": "OATHBREAKER_ANCIENTS_d84a8a0b-b648-464c-9bd5-1ed9b965da2a",
+          "SubclassOathBrokenEventFlag": "GLO_PaladinOathbreaker_Event_AncientsBrokeOath_7cf0bd9c-f089-45a3-88fb-03087d3d8b95",
+          "CrimesToReact": ["Assault", "UseForbiddenItem", "Vandalise"]
         }
       ]
     }
