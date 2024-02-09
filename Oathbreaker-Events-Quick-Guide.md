@@ -30,7 +30,7 @@ Mods/MODNAME/ScriptExtender/
                                           DescriptiveNameForListener.lua
 ```
 
-2. Be sure to do some of the basic setup for your `Config.json` as described in the official SE Documentation as well as the setup described in registering your Subclass for `OathFrameworkConfig.json` before proceeding.
+2. Be sure to do some of the [basic setup](https://github.com/BG3-Community-Library-Team/OathFramework/wiki/Oath-Framework-Config) for your `Config.json` as described in the official SE Documentation as well as the setup described in [registering your Subclass](https://github.com/BG3-Community-Library-Team/OathFramework/wiki/Oath-Framework-Config) for `OathFrameworkConfig.json` before proceeding.
 
 ### Setting up Requirements
 
