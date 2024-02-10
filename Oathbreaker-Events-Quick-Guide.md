@@ -76,8 +76,8 @@ Ext.Osiris.RegisterListener("FlagSet", 3, "after", function (flag, _, dialogInst
     -- Loop through the characters within the specific dialog instance
     for _, character in pairs(Osi.DB_DialogPlayers:Get(dialogInstance, _) do
       -- If the character found is tagged as a Devotion Paladin and a Paladin...
-      if IsTagged(character[1], SubclassTagId, 0) and 
-         IsTagged(character[1], PaladinTagId, 1) then
+      if IsTagged(character[1], SubclassTagId) and 
+         IsTagged(character[1], PaladinTagId) then
         -- Call the Oath Framework API passing in our mod's UUID, the character ID, their subclass tag, and whether to Break or Redeem them.
         Mods.OF.Api.ModifyOath({
           modGuids = {ModuleUUID},
@@ -179,8 +179,8 @@ function Actions.MercyToHag(dialogInstance)
 -- Loop through the characters within the specific dialog instance
   for _, character in pairs(Osi.DB_DialogPlayers:Get(dialogInstance, _) do
     -- If the character found is tagged as a Devotion Paladin and a Paladin...
-    if IsTagged(character[1], SubclassTagId, 0) and 
-       IsTagged(character[1], PaladinTagId, 1) then
+    if IsTagged(character[1], SubclassTagId) and 
+       IsTagged(character[1], PaladinTagId) then
       -- Call the Oath Framework API passing in our mod's UUID, the character ID, their subclass tag, and whether to Break or Redeem them.
       Mods.OF.Api.ModifyOath({
         modGuids = {ModuleUUID},
