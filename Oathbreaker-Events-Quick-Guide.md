@@ -74,7 +74,7 @@ Ext.Osiris.RegisterListener("FlagSet", 3, "after", function (flag, _, dialogInst
   -- If the Flag set equals the flag for the Hag being given mercy, then...
   if flag == "HAG_Hag_State_HagGivenMercy_a3c0a36a-ccce-4f35-7b54-9ab22d6ac534" then
     -- Loop through the characters within the specific dialog instance
-    for _, character in pairs(Osi.DB_DialogPlayers:Get(dialogInstance, _) do
+    for _, character in pairs(Osi.DB_DialogPlayers:Get(dialogInstance, _)) do
       -- If the character found is tagged as a Devotion Paladin and a Paladin...
       if IsTagged(character[1], SubclassTagId) and 
          IsTagged(character[1], PaladinTagId) then
